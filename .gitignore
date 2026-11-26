@@ -1,0 +1,6 @@
+docs/dont_track/
+data/tiny_dungeon_monsters/
+runs/
+
+__pycache__/
+.venv/

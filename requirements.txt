@@ -1,0 +1,6 @@
+# torch is not listed: install the build for your platform (CUDA / ROCm / CPU) from pytorch.org.
+# Tested with Python 3.14 and torch 2.14.1+rocm7.2.
+numpy==2.5.4
+pillow==12.3.0
+matplotlib==3.11.2
+pygame-ce==2.5.8
